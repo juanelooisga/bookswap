@@ -2,6 +2,10 @@
 
 Proyecto académico de una plataforma de intercambio de libros, con API REST en PHP y persistencia en MySQL.
 
+**[Probar la demo en vivo](https://bookswap-demo.onrender.com/)** · [Ver capturas](#capturas-del-sistema) · [Ejecutar localmente](#ejecutar-localmente)
+
+Para empezar, busca **El principito** en la sección **Buscar libros**. Si el servidor estaba inactivo, la primera carga puede tardar alrededor de un minuto. La demo es compartida y utiliza datos ficticios.
+
 ## Creador y desarrollador
 
 - Juan Isais Garcia
@@ -259,10 +263,6 @@ El ZIP incluye una prueba del controlador de estado. En modo CLI ese controlador
 
 ## Publicación y demo
 
-GitHub alojará el código, el esquema SQL y las instrucciones. No ejecutará el backend PHP ni almacenará la base de datos MySQL de la aplicación.
+La [demo en vivo](https://bookswap-demo.onrender.com/) ejecuta PHP en Render y guarda sus datos en una base MySQL dedicada en Filess. El despliegue usa la [rama de la demo](https://github.com/juanelooisga/bookswap/tree/codex/public-demo), que incluye el Dockerfile y la configuración de Render.
 
-La versión pública debe excluir `.env`, `vendor/`, cachés y datos personales. `composer.lock` y `.env.example` sí se incluyen para reproducir la instalación.
-
-La publicación de una demo en Internet se prepara por separado: requiere ejecutar PHP y conectar MySQL. Consultar primero los pendientes de [la revisión técnica](docs/REVISION.md).
-
-No se ha desplegado una demo pública de esta copia.
+La rama principal contiene la versión académica, el esquema SQL y las capturas de la ejecución local.
