@@ -5,6 +5,7 @@
 .env
 .env.*
 !.env.example
+/mysql-ca.pem
 
 # Cache y registros
 .phpunit.result.cache

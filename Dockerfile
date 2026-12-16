@@ -1,5 +1,8 @@
 FROM php:8.3-apache
-RUN docker-php-ext-install pdo_mysql && a2enmod rewrite headers
+RUN docker-php-ext-install pdo_mysql \
+    && a2enmod rewrite headers \
+    && (getent group 1000 >/dev/null || groupadd --gid 1000 render-secrets) \
+    && usermod --append --groups 1000 www-data
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 WORKDIR /var/www/html
 COPY composer.json composer.lock ./

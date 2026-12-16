@@ -8,3 +8,4 @@ docs
 tests
 *.zip
 .phpunit.result.cache
+mysql-ca.pem
